@@ -1,0 +1,21 @@
+{
+    "train_dir": "/home/user/4T_Storage/SJY/Infrared/datasets/kaist/visible/train",
+    "eval_dir": "/home/user/4T_Storage/SJY/Infrared/datasets/kaist/visible/test",
+    "outputs_dir": "/home/user/4T_Storage/SJY/Infrared/PID-main/TeVNet/outputs",
+    "lr": 0.001,
+    "batch_size": 32,
+    "num_epochs": 1000,
+    "num_epochs_save": 50,
+    "num_epochs_val": 10,
+    "num_workers": 8,
+    "resume": "/home/user/4T_Storage/SJY/Infrared/PID-main/TeVNet/outputs/last.pth",
+    "start_epoch": 509,
+    "vnums": 4,
+    "smp_model": "Unet",
+    "smp_encoder": "resnet18",
+    "smp_encoder_weights": "imagenet",
+    "use_swanlab": true,
+    "swanlab_project": "TeVNet",
+    "swanlab_experiment_name": null,
+    "swanlab_run_id": "rpxim3bs6wrpxepsaxaw8"
+}
